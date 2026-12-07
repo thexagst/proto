@@ -42,11 +42,11 @@ export function smoothScrollTo(target: string | number) {
 
   if (activeLenis) {
     activeLenis.scrollTo(element, {
-      offset: -76,
+      offset: -28,
       duration: 1.0,
     });
   } else {
-    const top = element.getBoundingClientRect().top + window.scrollY - 76;
+    const top = element.getBoundingClientRect().top + window.scrollY - 28;
     fallbackSmoothScroll(Math.max(0, top));
   }
 }

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Layers, Mail, MapPin, Phone, Rocket, Server } from "lucide-react";
+import { ArrowUpRight, Layers, Mail, Phone, Rocket, Server } from "lucide-react";
 import { portfolioData } from "@/data/portfolio";
 import { CopyEmailButton } from "@/components/CopyEmailButton";
 import { FadeUp } from "@/components/FadeUp";
@@ -8,6 +8,9 @@ const pillarIcons = [Layers, Server, Rocket];
 
 export default function HomePage() {
   const { profile, pillars, experiences, projects, skills } = portfolioData;
+  const nameParts = profile.name.split(" ");
+  const lastName = nameParts.pop();
+  const firstNames = nameParts.join(" ");
 
   return (
     <main className="mx-auto max-w-4xl px-5 pb-20 sm:px-8">
@@ -21,30 +24,26 @@ export default function HomePage() {
         </FadeUp>
 
         <FadeUp>
-          <h1 className="text-2xl font-semibold tracking-tight text-zinc-50 sm:text-4xl sm:leading-[1.18]">
-            Hi, I&apos;m {profile.name}. I build{" "}
-            <span className="bg-linear-to-r from-violet-300 via-fuchsia-300 to-teal-200 bg-clip-text text-transparent">
-              clean, reliable
-            </span>{" "}
-            web apps from front to back.
+          <h1 className="font-display text-3xl font-semibold tracking-tight text-zinc-50 sm:text-5xl sm:leading-[1.12]">
+            {firstNames}{" "}
+            <span className="inline-block bg-linear-to-r from-violet-200 via-fuchsia-300 to-violet-300 bg-clip-text text-transparent">
+              {lastName}
+            </span>
           </h1>
+        </FadeUp>
+
+        <FadeUp>
+          <p className="mt-2.5 text-sm font-medium sm:text-[15px]">
+            <span className="inline-block bg-linear-to-r from-zinc-100 from-65% to-sky-400 bg-clip-text text-transparent">
+              {profile.role}
+            </span>
+          </p>
         </FadeUp>
 
         <FadeUp>
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-zinc-400">
             {profile.bio}
           </p>
-        </FadeUp>
-
-        <FadeUp>
-          <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1.5 font-mono text-[11px] leading-none text-zinc-400">
-            <span className="inline-flex items-center gap-1.5 leading-none">
-              <MapPin className="h-3.5 w-3.5 -translate-y-[0.5px] text-teal-300/85" />
-              {profile.location}
-            </span>
-            <span className="text-zinc-700">·</span>
-            <span>{profile.role}</span>
-          </div>
         </FadeUp>
 
         <FadeUp>
@@ -71,7 +70,7 @@ export default function HomePage() {
       </section>
 
       {/* About / Engineering Pillars */}
-      <section id="about" className="scroll-mt-16 py-10">
+      <section id="about" className="scroll-mt-8 py-10">
         <FadeUp>
           <div className="h-px w-full bg-linear-to-r from-violet-500/40 via-fuchsia-500/20 to-transparent" />
           <p className="mt-8 font-mono text-[11px] uppercase tracking-widest text-fuchsia-300/90">
@@ -105,7 +104,7 @@ export default function HomePage() {
       </section>
 
       {/* Experience */}
-      <section id="experience" className="scroll-mt-16 py-10">
+      <section id="experience" className="scroll-mt-8 py-10">
         <FadeUp>
           <div className="h-px w-full bg-linear-to-r from-fuchsia-500/35 via-violet-500/20 to-transparent" />
           <div className="mt-8 flex items-baseline justify-between">
@@ -172,7 +171,7 @@ export default function HomePage() {
       </section>
 
       {/* Featured Projects */}
-      <section id="projects" className="scroll-mt-16 py-10">
+      <section id="projects" className="scroll-mt-8 py-10">
         <FadeUp>
           <div className="h-px w-full bg-linear-to-r from-violet-500/40 via-fuchsia-500/20 to-transparent" />
           <div className="mt-8 flex items-baseline justify-between">
@@ -245,7 +244,7 @@ export default function HomePage() {
       </section>
 
       {/* Tech Stack */}
-      <section id="stack" className="scroll-mt-16 py-10">
+      <section id="stack" className="scroll-mt-8 py-10">
         <FadeUp>
           <div className="h-px w-full bg-linear-to-r from-fuchsia-500/35 via-violet-500/20 to-transparent" />
           <p className="mt-8 font-mono text-[11px] uppercase tracking-widest text-fuchsia-300/90">
@@ -275,7 +274,7 @@ export default function HomePage() {
       </section>
 
       {/* Contact & Footer */}
-      <section id="contact" className="scroll-mt-16 pt-8">
+      <section id="contact" className="scroll-mt-8 pt-10">
         <FadeUp>
           <div className="relative overflow-hidden rounded-2xl border border-white/[0.09] bg-linear-to-br from-violet-950/45 via-[#120e20] to-fuchsia-950/35 p-6 sm:p-8">
             <div
@@ -292,9 +291,9 @@ export default function HomePage() {
                 05 / Contact
               </p>
 
-              <h2 className="mt-3 text-xl font-semibold tracking-tight text-zinc-50 sm:text-2xl">
+              <h2 className="font-display mt-3 text-xl font-semibold tracking-tight text-zinc-50 sm:text-2xl">
                 Let&apos;s chat or{" "}
-                <span className="bg-linear-to-r from-violet-300 via-fuchsia-300 to-teal-200 bg-clip-text text-transparent">
+                <span className="bg-linear-to-r from-violet-200 to-fuchsia-300 bg-clip-text text-transparent">
                   build something together
                 </span>
                 .
