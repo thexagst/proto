@@ -171,7 +171,7 @@ export const portfolioData = {
     },
     {
       slug: "la-hair-studio-pos",
-      year: "2024",
+      year: "2026",
       title: "La Hair Studio — Salon Point of Sale (POS) System",
       category: "POS & Business System",
       tagline: "Custom Point of Sale application tailored for salon services, cashier workflows, and daily reporting.",
