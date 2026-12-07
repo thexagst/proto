@@ -94,11 +94,11 @@ export const portfolioData = {
       company: "PT Antar Jemput Pickme",
       location: "Semarang",
       summary:
-        "Leading product delivery, sprint planning, and technical execution for core pickup and delivery web systems.",
+        "Leading product delivery, sprint planning, and technical execution for an app-based school shuttle platform where parents can monitor student pickups and drop-offs in real time.",
       highlights: [
-        "Coordinate development timelines, feature prioritization, and cross-functional collaboration from planning through production release.",
-        "Oversaw and implemented Xendit payment gateway integration for online payments, invoicing, and webhook reconciliation.",
-        "Guide system architecture and backend standards across Laravel, CodeIgniter 4, and PostgreSQL services to keep daily operations reliable.",
+        "Coordinate cross-functional product development for parent monitoring, driver workflows, and school shuttle scheduling from planning to release.",
+        "Oversaw and implemented Xendit payment gateway integration for subscription billing, invoicing, and automated webhook reconciliation.",
+        "Guide backend architecture and API standards across Laravel, CodeIgniter 4, and PostgreSQL to keep daily tracking and shuttle operations reliable.",
       ],
       stack: ["Project Management", "Laravel", "CodeIgniter 4", "PostgreSQL", "Xendit", "REST API"],
     },
@@ -110,11 +110,11 @@ export const portfolioData = {
       summary:
         "Built and maintained server-side systems, APIs, and database architectures for client web applications in a creative agency.",
       highlights: [
-        "Developed backend services, custom CMS platforms, and REST APIs using CodeIgniter 3/4, Laravel, and Native PHP.",
+        "Developed backend services, custom CMS platforms, and REST APIs using CodeIgniter 3, Laravel, and Native PHP.",
         "Designed relational MySQL database schemas, authentication flows, and third-party API integrations.",
         "Collaborated closely with frontend developers and designers to ship reliable client projects on schedule.",
       ],
-      stack: ["CodeIgniter 3/4", "Laravel", "PHP", "MySQL", "REST API"],
+      stack: ["CodeIgniter 3", "Laravel", "PHP", "MySQL", "REST API"],
     },
   ] as ExperienceItem[],
 
@@ -147,6 +147,29 @@ export const portfolioData = {
       ],
     },
     {
+      slug: "la-hair-studio-pos",
+      year: "2026",
+      title: "La Hair Studio — Salon Point of Sale (POS) System",
+      category: "POS & Business System",
+      tagline: "Custom Point of Sale application tailored for salon services, cashier workflows, and daily reporting.",
+      description:
+        "A web-based Point of Sale (POS) system built with CodeIgniter 4 for La Hair Studio to handle cashier transactions, service menus, stylist assignments, and daily sales recaps smoothly.",
+      impact: "Daily Salon Operations",
+      role: "Full Stack Developer",
+      stack: ["CodeIgniter 4", "PHP", "MySQL", "JavaScript", "Tailwind CSS"],
+      problem:
+        "Manual transaction recording at the cashier slowed down checkout during busy salon hours and made end-of-day revenue recaps prone to calculation errors.",
+      architecture: [
+        "Fast cashier interface for selecting hair treatments, add-on products, discounts, and payment methods.",
+        "Structured database schema linking transactions, services, stylists, and daily cash closing reports.",
+        "Role-based access separating front-desk cashiers from owner-level financial summaries.",
+      ],
+      outcomes: [
+        "Made checkout noticeably faster and cleaner for front-desk staff during peak hours.",
+        "Gave the studio owner clear, ready-to-read daily and monthly sales reports without manual tallying.",
+      ],
+    },
+    {
       slug: "bpbd-disaster-api-integration",
       year: "2026",
       title: "BPBD Provinsi Jawa Tengah — Disaster Tracking API Integration",
@@ -167,29 +190,6 @@ export const portfolioData = {
       outcomes: [
         "Automated delivery of earthquake, flood, and landslide tracking data into BPBD Provinsi Jateng's web interface.",
         "Removed the need to copy or update incident data manually from external sources.",
-      ],
-    },
-    {
-      slug: "la-hair-studio-pos",
-      year: "2026",
-      title: "La Hair Studio — Salon Point of Sale (POS) System",
-      category: "POS & Business System",
-      tagline: "Custom Point of Sale application tailored for salon services, cashier workflows, and daily reporting.",
-      description:
-        "A web-based Point of Sale (POS) system built for La Hair Studio to handle cashier transactions, service menus, stylist assignments, and daily sales recaps smoothly.",
-      impact: "Daily Salon Operations",
-      role: "Full Stack Developer",
-      stack: ["Laravel", "PHP", "MySQL", "JavaScript", "Tailwind CSS"],
-      problem:
-        "Manual transaction recording at the cashier slowed down checkout during busy salon hours and made end-of-day revenue recaps prone to calculation errors.",
-      architecture: [
-        "Fast cashier interface for selecting hair treatments, add-on products, discounts, and payment methods.",
-        "Structured database schema linking transactions, services, stylists, and daily cash closing reports.",
-        "Role-based access separating front-desk cashiers from owner-level financial summaries.",
-      ],
-      outcomes: [
-        "Made checkout noticeably faster and cleaner for front-desk staff during peak hours.",
-        "Gave the studio owner clear, ready-to-read daily and monthly sales reports without manual tallying.",
       ],
     },
     {
